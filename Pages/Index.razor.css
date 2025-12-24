@@ -1,0 +1,17 @@
+h1 {
+    text-align: center;
+}
+
+.select {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    margin: 20px 20px;
+    width: 150px;
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 16px;
+}

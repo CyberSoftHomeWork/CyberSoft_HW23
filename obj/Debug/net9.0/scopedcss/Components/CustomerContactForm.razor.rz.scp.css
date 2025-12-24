@@ -1,0 +1,97 @@
+/* CARD FORM */
+.contact-form[b-yy48ro6hrz] {
+    width: 420px;
+    margin: 20px auto;
+    padding: 24px 26px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TITLE */
+.contact-form h2[b-yy48ro6hrz] {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: #111827;
+}
+
+/* FORM GROUP */
+.form-group[b-yy48ro6hrz] {
+    margin-bottom: 14px;
+}
+
+/* LABEL */
+.form-group label[b-yy48ro6hrz] {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #374151;
+}
+
+/* INPUT / SELECT / TEXTAREA */
+.form-control[b-yy48ro6hrz] {
+    .form-control {
+        width: 100%;
+        padding: 8px 10px;
+        font-size: 13px;
+        border: 1px solid #d1d5db;
+        border-radius: 4px;
+        background-color: #fff;
+        outline: none;
+    }
+}
+
+/* PLACEHOLDER */
+.form-control[b-yy48ro6hrz]::placeholder {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+/* FOCUS */
+.form-control:focus[b-yy48ro6hrz] {
+    border-color: #3b82f6;
+}
+
+/* TEXTAREA */
+textarea.form-control[b-yy48ro6hrz] {
+    min-height: 200px;
+    resize: vertical;
+}
+
+/* ERROR MESSAGE */
+.validation-message[b-yy48ro6hrz] {
+    margin-top: 3px;
+    font-size: 11px;
+    color: #dc2626;
+}
+
+/* CHECKBOX */
+.checkbox-group[b-yy48ro6hrz] {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* SUBMIT BUTTON */
+.btn-submit[b-yy48ro6hrz] {
+    width: 100%;
+    margin-top: 14px;
+    padding: 9px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-submit:hover[b-yy48ro6hrz] {
+    background-color: #2563eb;
+}

@@ -1,0 +1,27 @@
+﻿@page "/"
+
+<PageTitle>Index</PageTitle>
+
+<div class="container">
+    <h1>Contact and Registration</h1>
+
+    @{
+        if (select)
+        {
+            <CourseRegistrationForm />
+        }
+        else
+        {
+            <CustomerContactForm />
+        }
+    }
+
+    <div class="select">
+        <button @onclick="() => select = false">Contact</button>
+        <button @onclick="() => select = true">Registration</button>
+    </div>
+</div>
+
+@code {
+    bool select = false;
+}

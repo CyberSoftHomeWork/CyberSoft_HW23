@@ -1,0 +1,1145 @@
+{
+  "Version": 1,
+  "Hash": "yOyneN+mH2bAdozV8zGsAypton4pIni1tVTcI1VCUhY=",
+  "Source": "CyberSoftHW_23",
+  "BasePath": "_content/CyberSoftHW_23",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CyberSoftHW_23\\wwwroot",
+      "Source": "CyberSoftHW_23",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\34trfkm37e-0pby6y0woz.gz",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "CyberSoftHW_23#[.{fingerprint=0pby6y0woz}]!.bundle.scp.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hckh16t4zr",
+      "Integrity": "Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\b3zbzhoayh-lp1ajjhrn8.gz",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "css/site#[.{fingerprint=lp1ajjhrn8}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "fmtqp065c1",
+      "Integrity": "iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\n6mttpnyho-0pby6y0woz.gz",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "CyberSoftHW_23#[.{fingerprint=0pby6y0woz}]?.styles.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hckh16t4zr",
+      "Integrity": "Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "CyberSoftHW_23#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "0pby6y0woz",
+      "Integrity": "tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "CyberSoftHW_23#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "0pby6y0woz",
+      "Integrity": "tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\css\\site.css",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lp1ajjhrn8",
+      "Integrity": "KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\favicon.png",
+      "SourceId": "CyberSoftHW_23",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\",
+      "BasePath": "_content/CyberSoftHW_23",
+      "RelativePath": "favicon#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ifv42okdf2",
+      "Integrity": "4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\b3zbzhoayh-lp1ajjhrn8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000625390869"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1598"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\b3zbzhoayh-lp1ajjhrn8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1598"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.lp1ajjhrn8.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\b3zbzhoayh-lp1ajjhrn8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000625390869"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1598"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lp1ajjhrn8"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.lp1ajjhrn8.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lp1ajjhrn8"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KRYQmpLWCXYzPu34VKbgrtwXDjZdukXBiY9WdDSz7ro="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.lp1ajjhrn8.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\b3zbzhoayh-lp1ajjhrn8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1598"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 10:27:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lp1ajjhrn8"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iY7K/BjkV0HfbpgZ/jD/cnPdPthHJMVEKtrhb2XJpEs="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.bundle.scp.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\34trfkm37e-0pby6y0woz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001068376068"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.bundle.scp.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.bundle.scp.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\34trfkm37e-0pby6y0woz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.bundle.scp.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.styles.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\n6mttpnyho-0pby6y0woz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001068376068"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.styles.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.0pby6y0woz.styles.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\n6mttpnyho-0pby6y0woz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0pby6y0woz"
+        },
+        {
+          "Name": "label",
+          "Value": "CyberSoftHW_23.styles.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.bundle.scp.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\34trfkm37e-0pby6y0woz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001068376068"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.bundle.scp.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_23.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.bundle.scp.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\34trfkm37e-0pby6y0woz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.styles.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\n6mttpnyho-0pby6y0woz.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001068376068"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.styles.css",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\scopedcss\\bundle\\CyberSoftHW_23.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4136"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tP1XBzlmP316yHcUfu5XPp1kdUKPDpVKJ5rnKaeyGgo="
+        }
+      ]
+    },
+    {
+      "Route": "CyberSoftHW_23.styles.css.gz",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\obj\\Debug\\net9.0\\compressed\\n6mttpnyho-0pby6y0woz.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "935"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 13:08:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qcqy4Dc8QGdcq10CQjzZ4s7ZgNpIV3wUeBkdLv6DC3U="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ifv42okdf2.png",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1148"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 08:41:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ifv42okdf2"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.png",
+      "AssetFile": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_23\\wwwroot\\favicon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1148"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 24 Dec 2025 08:41:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="
+        }
+      ]
+    }
+  ]
+}

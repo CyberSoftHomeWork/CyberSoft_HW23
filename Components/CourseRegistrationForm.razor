@@ -1,0 +1,82 @@
+@using CyberSoftHW_23.Models
+
+<EditForm Model="@model" OnValidSubmit="HandleSubmit">
+    <DataAnnotationsValidator />
+
+    <div class="contact-form">
+        <h2>Customer Registrantion Form</h2>
+
+        <div class="form-group">
+            <label>Full Name *</label>
+            <InputText class="form-control" placeholder="Enter your full name" @bind-Value="model.FullName"
+                style="width: 100%;" />
+            <ValidationMessage class="validation-message" For="@(() => model.FullName)" />
+        </div>
+
+        <div class="form-group">
+            <label>Email *</label>
+            <InputText class="form-control" placeholder="Enter your email" @bind-Value="model.Email"
+                style="width: 100%;" />
+            <ValidationMessage class="validation-message" For="@(() => model.Email)" />
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number *</label>
+            <InputText id="Test" class="form-control" placeholder="Enter your phone number"
+                @bind-Value="model.PhoneNumber" style="width: 100%;" />
+            <ValidationMessage class="validation-message" For="@(() => model.PhoneNumber)" />
+        </div>
+
+        <div class="form-group">
+            <label>Select Course *</label>
+            <InputSelect class="form-control" @bind-Value="model.SelectedService" style="width: 100%;">
+                <option value="">Choose...</option>
+                <option value="Web">WEB SCADA</option>
+                <option value="Mobile">PLC ROBOTIC, CNC</option>
+                <option value="SCADA">SCADA / PLC</option>
+            </InputSelect>
+            <ValidationMessage class="validation-message" For="@(() => model.SelectedService)" />
+        </div>
+
+        <div class="form-group">
+            <label>Study Mode *</label><br />
+            <InputRadioGroup @bind-Value="model.Mode">
+                <InputRadio Value="StudyMode.Online" /> Online
+                <InputRadio Value="StudyMode.Offline" /> Offline
+            </InputRadioGroup>
+            <ValidationMessage For="@(() => model.Mode)" />
+        </div>
+
+        <div class="form-group">
+            <label>Preferred Start Date *</label><br />
+            <InputDate @bind-Value="model.PreferredStartDate" class="input" style="width: 50%; font-size:16px" />
+            <ValidationMessage For="@(() => model.PreferredStartDate)" />
+        </div>
+
+        <div class="form-group">
+            <label>Comments of Notes </label>
+            <InputTextArea class="form-control" placeholder="Enter your message" @bind-Value="model.Message"
+                style="width: 100%; min-height:100px" />
+            <ValidationMessage class="validation-message" For="@(() => model.Message)" />
+        </div>
+
+        <div class="checkbox-group">
+            <InputCheckbox @bind-Value="model.AcceptTerms" />
+            <span>I agree to the terms and conditions *</span>
+        </div>
+        <ValidationMessage class="validation-message" For="@(() => model.AcceptTerms)" />
+
+        <button type="submit" class="btn-submit">
+            Submit
+        </button>
+    </div>
+</EditForm>
+
+@code {
+    private CourseRegistration model = new();
+
+    private void HandleSubmit()
+    {
+        // submit OK
+    }
+}
